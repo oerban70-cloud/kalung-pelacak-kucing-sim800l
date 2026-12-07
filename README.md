@@ -4,7 +4,7 @@ Kucingmu kabur, kamu tidak tahu dia di mana. Kalung ini mengirim lokasinya
 lewat SMS ke HP kamu: GPS membaca posisi, modul GSM mengirim tautan peta
 yang langsung bisa dibuka di HP.
 
-Video Short-nya: link menyusul setelah upload.
+Video Short-nya: https://www.youtube.com/shorts/J0_ECCUW4O4
 
 ## Cara kerja
 
