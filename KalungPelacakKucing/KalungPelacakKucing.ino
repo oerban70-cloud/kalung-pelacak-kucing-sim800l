@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/J0_ECCUW4O4
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Kalung Pelacak Kucing — ESP32 + GPS NEO-6M + SIM800L
 //
 // Kalung hewan peliharaan yang mengirim lokasi kucing lewat SMS.
